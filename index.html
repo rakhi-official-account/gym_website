@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan Performance Gym | Unlock Your Best Version</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        bebas: ['"Bebas Neue"', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        graphite: '#1A1A1A',
+                        electric: '#ccff00',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lenis CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.9/dist/lenis.css">
+</head>
+
+<body class="bg-black text-white font-inter overflow-x-hidden antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 p-6 flex justify-between items-center mix-blend-difference text-white">
+        <div class="text-3xl font-bebas tracking-wider">Titan Performance Gym</div>
+        <button
+            class="text-sm font-semibold uppercase tracking-widest hover:text-electric transition-colors">Menu</button>
+    </nav>
+
+    <!-- Lenis wrapper -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- SECTION 01 — CINEMATIC HERO -->
+            <section id="hero" class="relative w-full h-screen overflow-hidden flex items-center justify-center">
+                <div class="hero-bg absolute inset-0 w-full h-full">
+                    <!-- Image acting as cinematic background -->
+                    <div class="hero-img w-full h-full bg-cover bg-center"
+                        style="background-image: url('assets/hero_gym.png');"></div>
+                    <div class="absolute inset-0 bg-black/50"></div>
+                </div>
+                <div class="relative z-10 text-center px-4 flex flex-col items-center">
+                    <h1
+                        class="hero-title text-[12vw] font-bebas leading-[0.8] tracking-wider mb-6 opacity-0 translate-y-10">
+                        UNLOCK YOUR<br><span class="text-electric">BEST VERSION</span></h1>
+                    <p class="hero-subtitle text-lg md:text-2xl font-light mb-10 max-w-2xl opacity-0">Train harder. Move
+                        stronger. Live better.</p>
+                    <button
+                        class="hero-cta bg-electric text-black font-bebas text-2xl px-12 py-5 hover:bg-white transition-colors opacity-0">Join
+                        Now</button>
+                </div>
+            </section>
+
+            <!-- SECTION 02 — STORY SECTION -->
+            <section id="story" class="py-32 px-6 md:px-20 overflow-hidden z-10 cinematic-bg">
+                <div
+                    class="max-w-[90vw] mx-auto flex flex-col md:flex-row items-center justify-center gap-16 md:gap-32">
+                    <div class="w-full md:w-1/2 relative h-[80vh] overflow-hidden story-large-wrapper">
+                        <img src="assets/story_action.png" alt="Training Action"
+                            class="w-full h-[120%] object-cover object-center absolute top-[-10%] story-large">
+                    </div>
+                    <div class="w-full md:w-1/2 flex flex-col justify-center">
+                        <h2 class="text-6xl md:text-8xl font-bebas mb-8 leading-[0.9]">BEYOND<br>THE LIMITS</h2>
+                        <p class="text-gray-400 text-xl font-light leading-relaxed mb-12 max-w-md">Our philosophy is
+                            built on relentless progression. Step into an arena where every detail is engineered for
+                            peak performance. A sanctuary for the elite.</p>
+                        <div class="w-2/3 h-[40vh] relative overflow-hidden story-small-wrapper ml-auto">
+                            <img src="assets/about.png" alt="Detail"
+                                class="w-full h-[130%] object-cover object-center absolute top-[-15%] story-small">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 03 — TRAINING PROGRAMS -->
+            <section id="programs" class="text-white h-[400vh] cinematic-bg">
+                <div class="programs-sticky sticky top-0 h-screen flex flex-col justify-center overflow-hidden">
+                    <div class="pl-6 md:pl-20 mb-12 absolute top-20 left-0 z-10 mix-blend-difference">
+                        <h2 class="text-6xl md:text-[8rem] font-bebas leading-none">ELITE<br>PROGRAMS</h2>
+                    </div>
+                    <div class="programs-track flex gap-12 pl-[50vw] items-center h-full">
+                        <!-- Cards -->
+                        <div
+                            class="program-card w-[80vw] md:w-[500px] h-[65vh] shrink-0 relative group overflow-hidden cursor-pointer">
+                            <img src="assets/program.png"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-700">
+                            </div>
+                            <div class="absolute bottom-12 left-12">
+                                <h3 class="text-5xl font-bebas">Strength</h3>
+                                <div class="overflow-hidden h-0 group-hover:h-8 transition-all duration-500 mt-2">
+                                    <p
+                                        class="text-sm uppercase tracking-widest text-electric translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                        Explore Program</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="program-card w-[80vw] md:w-[500px] h-[65vh] shrink-0 relative group overflow-hidden cursor-pointer">
+                            <img src="assets/trainer.png"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-700">
+                            </div>
+                            <div class="absolute bottom-12 left-12">
+                                <h3 class="text-5xl font-bebas">HIIT</h3>
+                                <div class="overflow-hidden h-0 group-hover:h-8 transition-all duration-500 mt-2">
+                                    <p
+                                        class="text-sm uppercase tracking-widest text-electric translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                        Explore Program</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="program-card w-[80vw] md:w-[500px] h-[65vh] shrink-0 relative group overflow-hidden cursor-pointer">
+                            <img src="assets/story_action.png"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-700">
+                            </div>
+                            <div class="absolute bottom-12 left-12">
+                                <h3 class="text-5xl font-bebas">Functional</h3>
+                                <div class="overflow-hidden h-0 group-hover:h-8 transition-all duration-500 mt-2">
+                                    <p
+                                        class="text-sm uppercase tracking-widest text-electric translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                        Explore Program</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="program-card w-[80vw] md:w-[500px] h-[65vh] shrink-0 relative group overflow-hidden cursor-pointer">
+                            <img src="assets/hero_gym.png"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-700">
+                            </div>
+                            <div class="absolute bottom-12 left-12">
+                                <h3 class="text-5xl font-bebas">Cardio</h3>
+                                <div class="overflow-hidden h-0 group-hover:h-8 transition-all duration-500 mt-2">
+                                    <p
+                                        class="text-sm uppercase tracking-widest text-electric translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                        Explore Program</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="program-card w-[80vw] md:w-[500px] h-[65vh] shrink-0 relative group overflow-hidden cursor-pointer pr-[20vw]">
+                            <img src="assets/trainer_portrait.png"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-700">
+                            </div>
+                            <div class="absolute bottom-12 left-12">
+                                <h3 class="text-5xl font-bebas">Personal Training</h3>
+                                <div class="overflow-hidden h-0 group-hover:h-8 transition-all duration-500 mt-2">
+                                    <p
+                                        class="text-sm uppercase tracking-widest text-electric translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                                        Explore Program</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECTION 04 — CINEMATIC DISCOVERY -->
+            <section id="cinematic-discovery" class="relative py-24 flex flex-col items-center overflow-hidden border-y border-white/5 bg-[#090909]">
+                <!-- Layer: Atmospheric Smoke -->
+                <div class="smoke-layer absolute inset-0 pointer-events-none z-0"></div>
+                
+                <!-- Layer: Light Leaks -->
+                <div class="light-leaks absolute inset-0 pointer-events-none z-0"></div>
+
+                <!-- Title Header -->
+                <div class="container mx-auto px-6 relative z-10 w-full mb-12 text-center">
+                    <span class="text-xs uppercase tracking-[0.3em] text-[#ccff00] font-medium">Discovery</span>
+                    <h2 class="text-4xl md:text-5xl font-bebas text-white mt-2 tracking-wider">THE EXPERIENCE</h2>
+                </div>
+
+                <!-- Cinematic Accordion Panels Container -->
+                <div class="w-full max-w-[1400px] mx-auto px-6 relative z-10">
+                    <div id="cinematic-panels-container" class="relative w-full h-[65vh] md:h-[75vh] flex overflow-hidden border border-white/10 rounded-2xl bg-[#090909] shadow-2xl">
+                        
+                        <!-- Panel 1: Community -->
+                        <div class="cinematic-panel relative h-full flex-1 overflow-hidden cursor-pointer" data-index="0">
+                            <!-- Image Wrapper to maintain static scale & offsets -->
+                            <div class="panel-image-wrapper absolute inset-0 w-[var(--container-width,100%)] h-full pointer-events-none">
+                                <img src="assets/subsection.png" class="panel-image absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 ease-out origin-center">
+                            </div>
+                            <!-- Shadow/Dark overlay inside the panel -->
+                            <div class="panel-overlay absolute inset-0 bg-black/60 pointer-events-none transition-opacity duration-500"></div>
+                            
+                            <!-- Glassmorphism Card Overlay / Content -->
+                            <div class="panel-content absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 opacity-0 transition-all duration-500 pointer-events-none">
+                                <div class="bg-black/30 backdrop-blur-md border border-white/10 p-6 rounded-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)]">
+                                    <h3 class="text-2xl font-bebas text-white tracking-wide mb-1">COMMUNITY</h3>
+                                    <p class="text-sm font-light text-gray-305 leading-relaxed">Train with people who push you.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Training -->
+                        <div class="cinematic-panel relative h-full flex-1 overflow-hidden cursor-pointer" data-index="1">
+                            <div class="panel-image-wrapper absolute inset-0 w-[var(--container-width,100%)] h-full pointer-events-none">
+                                <img src="assets/subsection.png" class="panel-image absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 ease-out origin-center">
+                            </div>
+                            <div class="panel-overlay absolute inset-0 bg-black/60 pointer-events-none transition-opacity duration-500"></div>
+                            
+                            <div class="panel-content absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 opacity-0 transition-all duration-500 pointer-events-none">
+                                <div class="bg-black/30 backdrop-blur-md border border-white/10 p-6 rounded-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)]">
+                                    <h3 class="text-2xl font-bebas text-white tracking-wide mb-1">TRAINING</h3>
+                                    <p class="text-sm font-light text-gray-305 leading-relaxed">Built for consistency.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Recovery -->
+                        <div class="cinematic-panel relative h-full flex-1 overflow-hidden cursor-pointer" data-index="2">
+                            <div class="panel-image-wrapper absolute inset-0 w-[var(--container-width,100%)] h-full pointer-events-none">
+                                <img src="assets/subsection.png" class="panel-image absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 ease-out origin-center">
+                            </div>
+                            <div class="panel-overlay absolute inset-0 bg-black/60 pointer-events-none transition-opacity duration-500"></div>
+                            
+                            <div class="panel-content absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 opacity-0 transition-all duration-500 pointer-events-none">
+                                <div class="bg-black/30 backdrop-blur-md border border-white/10 p-6 rounded-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)]">
+                                    <h3 class="text-2xl font-bebas text-white tracking-wide mb-1">RECOVERY</h3>
+                                    <p class="text-sm font-light text-gray-305 leading-relaxed">Progress that lasts.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 4: Results -->
+                        <div class="cinematic-panel relative h-full flex-1 overflow-hidden cursor-pointer" data-index="3">
+                            <div class="panel-image-wrapper absolute inset-0 w-[var(--container-width,100%)] h-full pointer-events-none">
+                                <img src="assets/subsection.png" class="panel-image absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 ease-out origin-center">
+                            </div>
+                            <div class="panel-overlay absolute inset-0 bg-black/60 pointer-events-none transition-opacity duration-500"></div>
+                            
+                            <div class="panel-content absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 opacity-0 transition-all duration-500 pointer-events-none">
+                                <div class="bg-black/30 backdrop-blur-md border border-white/10 p-6 rounded-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)]">
+                                    <h3 class="text-2xl font-bebas text-white tracking-wide mb-1">RESULTS</h3>
+                                    <p class="text-sm font-light text-gray-305 leading-relaxed">Visible improvement.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 05 — TRAINER SHOWCASE -->
+            <section id="trainers" class="py-32 min-h-screen overflow-hidden flex flex-col justify-center cinematic-bg">
+                <div class="container mx-auto px-6 md:px-20 relative z-10">
+                    <h2
+                        class="text-[12vw] font-bebas text-center mb-10 text-white opacity-5 tracking-tighter absolute top-0 left-0 w-full pointer-events-none">
+                        MASTERS</h2>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-12 relative mt-24">
+                        <div class="trainer-card relative group w-full max-w-[500px] z-10">
+                            <div class="overflow-hidden h-[700px] relative">
+                                <img src="assets/trainer_portrait.png"
+                                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-90">
+                                </div>
+                            </div>
+                            <div class="absolute bottom-10 left-10 right-10">
+                                <h3 class="text-6xl font-bebas text-white mb-2">MARCUS IRON</h3>
+                                <p class="text-electric text-sm tracking-widest uppercase mb-4">Head of Strength</p>
+                                <div
+                                    class="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-in-out">
+                                    <div class="overflow-hidden">
+                                        <p class="text-gray-400 font-light pt-2 pb-4">Former Olympian dedicated to
+                                            building elite physical resilience. Transform your limits into your
+                                            baseline.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating secondary trainers -->
+                        <div
+                            class="hidden md:block absolute top-[5%] left-[5%] w-[280px] h-[380px] group overflow-hidden float-anim-1 cursor-pointer">
+                            <img src="assets/story_action.png"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-500">
+                            </div>
+                            <div class="absolute bottom-8 left-8">
+                                <p class="text-electric text-xs tracking-widest uppercase mb-1">Cardio</p>
+                                <h4 class="text-3xl font-bebas text-white">SARAH L.</h4>
+                            </div>
+                        </div>
+
+                        <div
+                            class="hidden md:block absolute bottom-[5%] right-[5%] w-[320px] h-[450px] group overflow-hidden float-anim-2 cursor-pointer z-20">
+                            <img src="assets/program.png"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                            <div
+                                class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-500">
+                            </div>
+                            <div class="absolute bottom-8 left-8">
+                                <p class="text-electric text-xs tracking-widest uppercase mb-1">Functional</p>
+                                <h4 class="text-3xl font-bebas text-white">DAVID K.</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 06 — GYM GALLERY -->
+            <section id="gallery" class="py-48 overflow-hidden cinematic-bg">
+
+                <div class="container mx-auto px-6 relative z-10">
+                    <h2 class="text-7xl md:text-9xl font-bebas text-center mb-32 tracking-wider text-white">THE
+                        SANCTUARY</h2>
+
+                    <div class="relative max-w-7xl mx-auto">
+                        <!-- Connection Lines (Hidden on mobile for cleaner layout) -->
+                        <div class="hidden md:block absolute inset-0 pointer-events-none z-0">
+                            <!-- Central Vertical Line -->
+                            <div class="conn-line-v absolute left-1/2 top-0 bottom-0 w-[1px] bg-white/10 origin-top">
+                            </div>
+
+                            <!-- Branch to Item 1 (Left) -->
+                            <div
+                                class="conn-line-h absolute left-[25%] right-1/2 top-[15%] h-[1px] bg-white/10 origin-right flex items-center justify-start">
+                                <div class="w-2 h-2 rounded-full border border-white/30 bg-black absolute -left-1">
+                                </div>
+                            </div>
+
+                            <!-- Branch to Item 2 (Right) -->
+                            <div
+                                class="conn-line-h absolute left-1/2 right-[25%] top-[40%] h-[1px] bg-white/10 origin-left flex items-center justify-end">
+                                <div class="w-2 h-2 rounded-full border border-white/30 bg-black absolute -right-1">
+                                </div>
+                            </div>
+
+                            <!-- Branch to Item 3 (Left) -->
+                            <div
+                                class="conn-line-h absolute left-[25%] right-1/2 top-[70%] h-[1px] bg-white/10 origin-right flex items-center justify-start">
+                                <div class="w-2 h-2 rounded-full border border-white/30 bg-black absolute -left-1">
+                                </div>
+                            </div>
+
+                            <!-- Branch to Item 4 (Right) -->
+                            <div
+                                class="conn-line-h absolute left-1/2 right-[25%] top-[90%] h-[1px] bg-white/10 origin-left flex items-center justify-end">
+                                <div class="w-2 h-2 rounded-full border border-white/30 bg-black absolute -right-1">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 gallery-grid relative z-10">
+                            <div
+                                class="gallery-item overflow-hidden aspect-square mt-0 md:mt-20 w-[90%] mx-auto gallery-glow">
+                                <img src="assets/gallery_abstract.png"
+                                    class="w-full h-[130%] object-cover object-center -mt-[15%] gallery-img" />
+                            </div>
+                            <div class="gallery-item overflow-hidden aspect-[4/5] w-full gallery-glow">
+                                <img src="assets/hero_gym.png"
+                                    class="w-full h-[130%] object-cover object-center -mt-[15%] gallery-img" />
+                            </div>
+                            <div class="gallery-item overflow-hidden aspect-[3/4] mt-16 md:mt-40 w-full gallery-glow">
+                                <img src="assets/story_action.png"
+                                    class="w-full h-[130%] object-cover object-center -mt-[15%] gallery-img" />
+                            </div>
+                            <div
+                                class="gallery-item overflow-hidden aspect-square mt-16 md:mt-10 w-[80%] mx-auto gallery-glow">
+                                <img src="assets/about.png"
+                                    class="w-full h-[130%] object-cover object-center -mt-[15%] gallery-img" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 07 — MEMBERSHIP -->
+            <section id="membership" class="py-40 text-white relative cinematic-bg">
+                <div class="container mx-auto px-6 max-w-7xl relative z-10">
+                    <div class="text-center mb-32">
+                        <h2 class="text-6xl md:text-8xl font-bebas mb-6">JOIN THE ELITE</h2>
+                        <p class="text-xl text-gray-400 font-light">Select your tier of excellence.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                        <!-- Basic -->
+                        <div
+                            class="membership-card bg-graphite/50 backdrop-blur-sm p-12 border border-white/10 hover:border-white/30 transition-all duration-500 flex flex-col cursor-pointer group hover:-translate-y-4 h-[600px]">
+                            <h3 class="text-3xl font-bebas mb-2 text-gray-400 group-hover:text-white transition-colors">
+                                ACCESS</h3>
+                            <div class="text-6xl font-bebas mb-10">₹4,999<span class="text-2xl text-gray-500">/mo</span>
+                            </div>
+                            <ul class="space-y-6 mb-12 flex-grow text-gray-400">
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-electric"></div> Full Gym Access
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-electric"></div> Locker Room & Spa
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-gray-700"></div> <span
+                                        class="line-through">Group Classes</span>
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full py-5 border border-white/20 font-bebas text-2xl tracking-wider group-hover:bg-white group-hover:text-black transition-all duration-300">Select</button>
+                        </div>
+                        <!-- Premium -->
+                        <div
+                            class="membership-card bg-zinc-900 p-14 border border-electric relative shadow-[0_0_50px_rgba(204,255,0,0.1)] hover:shadow-[0_0_80px_rgba(204,255,0,0.2)] transition-all duration-500 flex flex-col cursor-pointer group hover:-translate-y-4 md:scale-105 z-20 h-[650px]">
+                            <div
+                                class="absolute top-0 left-1/2 -translate-x-1/2 bg-electric text-black font-bebas px-8 py-1.5 text-sm tracking-widest shadow-[0_5px_15px_rgba(204,255,0,0.3)]">
+                                MOST POPULAR</div>
+                            <h3 class="text-4xl font-bebas mb-2 mt-4 text-white">ULTRA</h3>
+                            <div class="text-7xl font-bebas mb-10">₹7,999<span class="text-2xl text-gray-400">/mo</span>
+                            </div>
+                            <ul class="space-y-6 mb-12 flex-grow text-gray-200">
+                                <li class="flex items-center gap-4">
+                                    <div class="w-2 h-2 rounded-full bg-electric shadow-[0_0_10px_rgba(204,255,0,0.8)]">
+                                    </div> Full Gym Access
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-2 h-2 rounded-full bg-electric shadow-[0_0_10px_rgba(204,255,0,0.8)]">
+                                    </div> Locker Room & Spa
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-2 h-2 rounded-full bg-electric shadow-[0_0_10px_rgba(204,255,0,0.8)]">
+                                    </div> Unlimited Group Classes
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-2 h-2 rounded-full bg-electric shadow-[0_0_10px_rgba(204,255,0,0.8)]">
+                                    </div> Recovery Zone Access
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full py-5 bg-electric text-black font-bebas text-2xl tracking-wider hover:bg-white hover:text-black transition-all duration-300">Select</button>
+                        </div>
+                        <!-- VIP -->
+                        <div
+                            class="membership-card bg-graphite/50 backdrop-blur-sm p-12 border border-white/10 hover:border-white/30 transition-all duration-500 flex flex-col cursor-pointer group hover:-translate-y-4 h-[600px]">
+                            <h3 class="text-3xl font-bebas mb-2 text-gray-400 group-hover:text-white transition-colors">
+                                ELITE</h3>
+                            <div class="text-6xl font-bebas mb-10">₹14,999<span class="text-2xl text-gray-500">/mo</span>
+                            </div>
+                            <ul class="space-y-6 mb-12 flex-grow text-gray-400">
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-electric"></div> All ULTRA Benefits
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-electric"></div> Dedicated Locker
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-electric"></div> 4x PT Sessions/mo
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full py-5 border border-white/20 font-bebas text-2xl tracking-wider group-hover:bg-white group-hover:text-black transition-all duration-300">Select</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 08 — TESTIMONIALS -->
+            <section id="testimonials" class="py-40 border-t border-white/10 overflow-hidden cinematic-bg">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    <h2 class="text-sm font-semibold tracking-widest text-electric uppercase mb-24 text-center">The Word
+                    </h2>
+
+                    <div class="flex flex-col md:flex-row items-center gap-16 md:gap-32">
+                        <!-- Left: Portraits -->
+                        <div
+                            class="w-full md:w-1/3 relative h-[450px] flex items-center justify-center testimonials-portraits">
+                            <!-- JS driven -->
+                        </div>
+
+                        <!-- Right: Review -->
+                        <div class="w-full md:w-2/3 relative">
+                            <div
+                                class="text-[150px] leading-none text-electric font-serif absolute -top-16 -left-12 opacity-10 pointer-events-none">
+                                "</div>
+                            <div id="review-text"
+                                class="text-4xl md:text-6xl font-light leading-tight mb-10 transition-all duration-700 opacity-100 translate-y-0 relative z-10">
+                                This place ruined every other gym for me. The atmosphere, the equipment, the energy—it's
+                                unparalleled.
+                            </div>
+                            <div id="review-author"
+                                class="text-2xl font-bebas tracking-wider text-electric transition-all duration-700 opacity-100 translate-y-0 relative z-10">
+                                JAMES W. — MEMBER SINCE '22
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 09 — FINAL CTA -->
+            <section id="cta" class="relative py-64 bg-black flex items-center justify-center overflow-hidden">
+                <div class="absolute inset-0 opacity-40">
+                    <img src="assets/gallery_abstract.png" class="w-full h-full object-cover parallax-bg">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black"></div>
+                <div class="relative z-10 text-center flex flex-col items-center cta-content">
+                    <h2 class="text-7xl md:text-[10rem] font-bebas mb-12 tracking-wider leading-[0.85]">YOUR
+                        TRANSFORMATION<br>STARTS TODAY</h2>
+                    <button
+                        class="group relative px-16 py-6 bg-electric text-black font-bebas text-4xl overflow-hidden hover:text-white transition-colors duration-500">
+                        <span class="relative z-10 mix-blend-difference text-white">JOIN THE CLUB</span>
+                        <div
+                            class="absolute inset-0 bg-white translate-y-[101%] group-hover:translate-y-0 transition-transform duration-500 ease-out z-0">
+                        </div>
+                    </button>
+                </div>
+            </section>
+
+            <!-- SECTION 10 — FOOTER -->
+            <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+                <div
+                    class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-start gap-16 mb-20">
+                    <div class="w-full md:w-1/3">
+                        <div class="text-6xl font-bebas tracking-wider mb-6 text-white">Titan Performance Gym</div>
+                        <p class="text-gray-400 font-light max-w-sm text-lg leading-relaxed">The pinnacle of physical
+                            conditioning. Not just a gym, but an arena for the elite.</p>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-16 md:gap-24 w-full md:w-auto">
+                        <div class="flex flex-col gap-6">
+                            <h4 class="font-bebas text-2xl tracking-widest text-gray-500">LOCATION</h4>
+                            <p class="text-gray-300 font-light text-lg">2nd Floor, Royal Square,<br>Deshpande Nagar, Hubli, Karnataka – 580029</p>
+                        </div>
+                        <div class="flex flex-col gap-6">
+                            <h4 class="font-bebas text-2xl tracking-widest text-gray-500">CONTACT</h4>
+                            <p class="text-gray-300 font-light text-lg">join@titanperformancegym.com<br>+91 87924 56381</p>
+                        </div>
+                        <div class="flex flex-col gap-6">
+                            <h4 class="font-bebas text-2xl tracking-widest text-gray-500">SOCIAL</h4>
+                            <a href="#"
+                                class="text-gray-300 font-light text-lg hover:text-electric transition-colors">Instagram</a>
+                            <a href="#"
+                                class="text-gray-300 font-light text-lg hover:text-electric transition-colors">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="container mx-auto px-6 max-w-7xl border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600 font-light tracking-wide">
+                    <p>&copy; 2026 Titan Performance Gym. All rights reserved.</p>
+                    <div class="flex gap-8 mt-6 md:mt-0">
+                        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>ript src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js?v=2"></script>
+</body>
+
+</html>
